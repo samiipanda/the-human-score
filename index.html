@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE HUMAN SCORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="logo">THE HUMAN SCORE<span>.</span></div>
+
+    <button id="soundToggle" class="sound-btn">
+      🔊 SOUND ON
+    </button>
+  </header>
+
+  <main>
+
+    <!-- INTRO SCREEN -->
+    <section id="introScreen" class="screen active">
+      <p class="eyebrow">THE ULTIMATE BRAIN CHALLENGE</p>
+
+      <h1>HOW WELL<br>DO YOU <span>PERFORM?</span></h1>
+
+      <p class="description">
+        Five challenges. One final score.
+        Discover how you perform under pressure.
+      </p>
+
+      <button id="startBtn" class="main-btn">
+        START THE TEST →
+      </button>
+
+      <p class="small-text">ARE YOU READY?</p>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="gameScreen" class="screen">
+      <div class="game-header">
+        <span id="testNumber">TEST 01 / 05</span>
+        <span id="testName">REACTION TEST</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+
+      <div id="gameContent">
+        <h2>GET READY!</h2>
+        <p>Your first challenge is coming...</p>
+      </div>
+    </section>
+
+<!-- TRANSITION SCREEN -->
+<section id="transitionScreen" class="screen">
+
+  <p class="eyebrow">CHALLENGE COMPLETED</p>
+
+  <div class="transition-check">✓</div>
+
+  <h1>ONE DOWN.<br><span>FOUR TO GO.</span></h1>
+
+  <p id="completedMessage" class="description">
+    Reaction Test completed!
+  </p>
+
+  <div class="next-test-card">
+
+    <p class="next-label">UP NEXT · TEST 02 / 05</p>
+
+    <h2 id="nextTestName">MEMORY TEST</h2>
+
+    <p id="nextTestDescription">
+      Remember the numbers. Rebuild the sequence.
+    </p>
+
+    <div class="next-test-meta">
+      <span>🧠 MEMORY</span>
+      <span>3 LEVELS</span>
+    </div>
+
+  </div>
+
+  <button id="continueBtn" class="main-btn">
+    CONTINUE →
+  </button>
+
+  <p class="small-text">YOUR NEXT CHALLENGE AWAITS</p>
+
+</section>
+
+    <!-- RESULT SCREEN -->
+   
+<section id="resultScreen" class="screen">
+  <div class="final-stage">
+
+    <p class="final-kicker">FINAL ANALYSIS COMPLETE</p>
+
+    <div class="blue-fire">
+      <div class="fire-ring"></div>
+      <div class="fire-core"></div>
+      <div class="fire-glow"></div>
+      <div class="fire-particles"></div>
+    </div>
+
+    <div class="final-score-wrap">
+      <p class="final-score-label">YOUR HUMAN SCORE</p>
+
+      <div class="final-score-number">
+        <span id="finalScore">0</span>
+        <small>/100</small>
+      </div>
+
+      <div class="final-score-line"></div>
+    </div>
+
+    <h1 id="resultTitle" class="final-title">
+      YOUR HUMAN SCORE
+    </h1>
+
+    <p id="resultDescription" class="final-description">
+      FOUR CHALLENGES. ONE RESULT.
+    </p>
+
+    <button id="restartBtn" class="main-btn final-restart">
+      TRY AGAIN ↻
+    </button>
+
+  </div>
+</section>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
